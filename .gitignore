@@ -24,8 +24,9 @@ __pycache__/
 .cache/
 huggingface/
 
-# 前端工程（构建产物 web/dist 需入库供 nginx 挂载）
+# 前端工程（web/dist 由 npm run build 生成，不入库；nginx 挂载与部署包均取工作区文件）
 web/node_modules/
+web/dist/
 
 # OS
 Thumbs.db

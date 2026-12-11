@@ -609,7 +609,7 @@ web/
 cd web
 npm install            # 全局 registry 为废弃 taobao 地址，需显式镜像：npm install lucide-vue-next echarts --registry=https://registry.npmmirror.com
 npm run dev                # 5173 联调：代理 /api（含 ws）与 /run，后端无需 nginx
-npm run build              # 产物清空重建写入 dist/（需入库，nginx bind 挂载依赖宿主文件）
+npm run build              # 产物清空重建写入 dist/（不入库；clone 后须先构建，nginx bind 挂载与部署包均取工作区文件）
 ```
 
 ### 10.3 登录门禁与多用户
